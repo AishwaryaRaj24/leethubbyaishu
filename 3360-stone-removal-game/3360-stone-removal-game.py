@@ -1,4 +1,5 @@
 class Solution(object):
+    
     def canAliceWin(self, n):
         def solve(stones,remove ):
             if stones<remove:
