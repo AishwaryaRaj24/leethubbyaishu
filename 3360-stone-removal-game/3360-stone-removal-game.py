@@ -1,9 +1,5 @@
 class Solution(object):
     def canAliceWin(self, n):
-        """
-        :type n: int
-        :rtype: bool
-        """
         def solve(stones,remove ):
             if stones<remove:
                 return False
