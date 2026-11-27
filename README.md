@@ -11,4 +11,16 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3360-stone-removal-game](https://github.com/AishwaryaRaj24/leethubbyaishu/tree/main/3360-stone-removal-game/) | Easy |
+## Array
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3946-maximum-number-of-items-from-sale-i](https://github.com/AishwaryaRaj24/leethubbyaishu/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
+## Dynamic Programming
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3946-maximum-number-of-items-from-sale-i](https://github.com/AishwaryaRaj24/leethubbyaishu/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
+## Greedy
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3946-maximum-number-of-items-from-sale-i](https://github.com/AishwaryaRaj24/leethubbyaishu/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
 <!---LeetCode Topics End-->
