@@ -9,10 +9,11 @@ class Solution(object):
             for j in range(n):
 
                 if i != j and items[j][0] % items[i][0] == 0:
-                    
+
                     bonus[i] += 1
         dp = [0] * (budget + 1)
         for i in range(n):
+            
             price = items[i][1]
             free = bonus[i]
             newdp = dp[:]
