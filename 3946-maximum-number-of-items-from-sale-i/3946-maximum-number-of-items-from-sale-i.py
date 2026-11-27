@@ -1,4 +1,5 @@
 class Solution(object):
+    
     def maximumSaleItems(self, items, budget):
         n = len(items)
         bonus = [0] * n
