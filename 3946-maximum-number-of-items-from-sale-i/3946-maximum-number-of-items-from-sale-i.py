@@ -39,5 +39,4 @@ class Solution(object):
                 )
 
             dp = newdp
-
         return dp[budget]
