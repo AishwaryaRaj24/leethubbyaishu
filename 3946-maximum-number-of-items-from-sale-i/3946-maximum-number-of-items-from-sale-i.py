@@ -1,10 +1,5 @@
 class Solution(object):
     def maximumSaleItems(self, items, budget):
-        """
-        :type items: List[List[int]]
-        :type budget: int
-        :rtype: int
-        """
         n = len(items)
         bonus = [0] * n
         for i in range(n):
