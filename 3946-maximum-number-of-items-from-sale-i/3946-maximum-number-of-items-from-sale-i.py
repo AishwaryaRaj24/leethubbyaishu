@@ -7,8 +7,9 @@ class Solution(object):
         for i in range(n):
 
             for j in range(n):
-                
+
                 if i != j and items[j][0] % items[i][0] == 0:
+                    
                     bonus[i] += 1
         dp = [0] * (budget + 1)
         for i in range(n):
