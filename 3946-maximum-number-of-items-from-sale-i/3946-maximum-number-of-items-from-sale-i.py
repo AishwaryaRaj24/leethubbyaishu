@@ -13,11 +13,12 @@ class Solution(object):
                     bonus[i] += 1
         dp = [0] * (budget + 1)
         for i in range(n):
-            
+
             price = items[i][1]
             free = bonus[i]
             newdp = dp[:]
             for b in range(price, budget + 1):
+                
                 newdp[b] = max(
                     newdp[b],
                     dp[b - price] + 1 + free
