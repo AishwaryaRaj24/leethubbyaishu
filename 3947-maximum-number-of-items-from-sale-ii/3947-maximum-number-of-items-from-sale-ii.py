@@ -53,8 +53,5 @@ class Solution(object):
 
             total += 2 * take
             budget -= price * take
-
-        # Spend remaining budget on cheapest regular items
         total += budget // minPrice
-
         return total
