@@ -1,12 +1,13 @@
 class Solution(object):
 
     def maximumSaleItems(self, items, budget):
-        
+
         n = len(items)
         minPrice = min(price for factor, price in items)
         maxFactor = n
         freq = [0] * (maxFactor + 1)
         for factor, price in items:
+            
             freq[factor] += 1
         bonus = [0] * (maxFactor + 1)
         for factor in range(1, maxFactor + 1):
