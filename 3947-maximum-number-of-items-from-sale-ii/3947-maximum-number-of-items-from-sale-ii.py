@@ -22,12 +22,14 @@ class Solution(object):
 
             freeCount = bonus[factor]
             if freeCount > 0 and price < 2 * minPrice:
-                
+
                 deals.append((price, freeCount))
         deals.sort()
         total = 0
         for price, capacity in deals:
+
             if budget < price:
+                
                 break
             take = min(capacity, budget // price)
             total += 2 * take
