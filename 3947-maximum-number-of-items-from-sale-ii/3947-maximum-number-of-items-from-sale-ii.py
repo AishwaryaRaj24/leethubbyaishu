@@ -7,10 +7,11 @@ class Solution(object):
         maxFactor = n
         freq = [0] * (maxFactor + 1)
         for factor, price in items:
-            
+
             freq[factor] += 1
         bonus = [0] * (maxFactor + 1)
         for factor in range(1, maxFactor + 1):
+            
             count = 0
             for multiple in range(factor, maxFactor + 1, factor):
                 count += freq[multiple]
