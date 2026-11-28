@@ -14,11 +14,12 @@ class Solution(object):
 
             count = 0
             for multiple in range(factor, maxFactor + 1, factor):
-                
+
                 count += freq[multiple]
             bonus[factor] = count - 1
         deals = []
         for factor, price in items:
+            
             freeCount = bonus[factor]
             if freeCount > 0 and price < 2 * minPrice:
                 deals.append((price, freeCount))
