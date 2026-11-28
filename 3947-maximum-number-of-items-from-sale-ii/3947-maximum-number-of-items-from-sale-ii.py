@@ -19,9 +19,10 @@ class Solution(object):
             bonus[factor] = count - 1
         deals = []
         for factor, price in items:
-            
+
             freeCount = bonus[factor]
             if freeCount > 0 and price < 2 * minPrice:
+                
                 deals.append((price, freeCount))
         deals.sort()
         total = 0
