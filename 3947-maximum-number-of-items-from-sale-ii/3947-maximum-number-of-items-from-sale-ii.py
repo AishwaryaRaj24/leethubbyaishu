@@ -1,6 +1,7 @@
 class Solution(object):
-    
+
     def maximumSaleItems(self, items, budget):
+        
         n = len(items)
         minPrice = min(price for factor, price in items)
         maxFactor = n
