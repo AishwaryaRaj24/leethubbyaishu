@@ -1,13 +1,6 @@
 class Solution(object):
     def maximumSaleItems(self, items, budget):
-        """
-        :type items: List[List[int]]
-        :type budget: int
-        :rtype: int
-        """
         n = len(items)
-
-        # Find the cheapest price and maximum factor
         minPrice = min(price for factor, price in items)
         maxFactor = n
         freq = [0] * (maxFactor + 1)
