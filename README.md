@@ -38,4 +38,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/AishwaryaRaj24/leethubbyaishu/tree/main/0001-two-sum/) | Easy |
+## Union-Find
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2076-process-restricted-friend-requests](https://github.com/AishwaryaRaj24/leethubbyaishu/tree/main/2076-process-restricted-friend-requests/) | Hard |
+## Graph Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2076-process-restricted-friend-requests](https://github.com/AishwaryaRaj24/leethubbyaishu/tree/main/2076-process-restricted-friend-requests/) | Hard |
 <!---LeetCode Topics End-->
