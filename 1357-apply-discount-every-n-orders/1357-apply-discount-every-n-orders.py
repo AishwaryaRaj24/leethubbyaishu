@@ -1,12 +1,6 @@
 class Cashier(object):
 
     def __init__(self, n, discount, products, prices):
-        """
-        :type n: int
-        :type discount: int
-        :type products: List[int]
-        :type prices: List[int]
-        """
         self.n = n
         self.discount = discount
         self.count = 0
