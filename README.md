@@ -15,6 +15,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/AishwaryaRaj24/leethubbyaishu/tree/main/0001-two-sum/) | Easy |
+| [1357-apply-discount-every-n-orders](https://github.com/AishwaryaRaj24/leethubbyaishu/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/AishwaryaRaj24/leethubbyaishu/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/AishwaryaRaj24/leethubbyaishu/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
 ## Dynamic Programming
@@ -38,6 +39,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/AishwaryaRaj24/leethubbyaishu/tree/main/0001-two-sum/) | Easy |
+| [1357-apply-discount-every-n-orders](https://github.com/AishwaryaRaj24/leethubbyaishu/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -46,4 +48,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2076-process-restricted-friend-requests](https://github.com/AishwaryaRaj24/leethubbyaishu/tree/main/2076-process-restricted-friend-requests/) | Hard |
+## Design
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1357-apply-discount-every-n-orders](https://github.com/AishwaryaRaj24/leethubbyaishu/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 <!---LeetCode Topics End-->
