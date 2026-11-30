@@ -10,11 +10,6 @@ class Cashier(object):
             self.price[products[i]] = prices[i]
 
     def getBill(self, product, amount):
-        """
-        :type product: List[int]
-        :type amount: List[int]
-        :rtype: float
-        """
         self.count += 1
         bill = 0
 
