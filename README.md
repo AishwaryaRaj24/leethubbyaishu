@@ -6,6 +6,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/AishwaryaRaj24/leethubbyaishu/tree/main/1201-ugly-number-iii/) | Medium |
 | [3360-stone-removal-game](https://github.com/AishwaryaRaj24/leethubbyaishu/tree/main/3360-stone-removal-game/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
@@ -52,4 +53,32 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1357-apply-discount-every-n-orders](https://github.com/AishwaryaRaj24/leethubbyaishu/tree/main/1357-apply-discount-every-n-orders/) | Medium |
+## Binary Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/AishwaryaRaj24/leethubbyaishu/tree/main/1201-ugly-number-iii/) | Medium |
+## Combinatorics
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/AishwaryaRaj24/leethubbyaishu/tree/main/1201-ugly-number-iii/) | Medium |
+## Number Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/AishwaryaRaj24/leethubbyaishu/tree/main/1201-ugly-number-iii/) | Medium |
+## Least Common Multiple
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/AishwaryaRaj24/leethubbyaishu/tree/main/1201-ugly-number-iii/) | Medium |
+## Euclidean Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/AishwaryaRaj24/leethubbyaishu/tree/main/1201-ugly-number-iii/) | Medium |
+## Greatest Common Divisor
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/AishwaryaRaj24/leethubbyaishu/tree/main/1201-ugly-number-iii/) | Medium |
+## Inclusion-Exclusion Principle
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/AishwaryaRaj24/leethubbyaishu/tree/main/1201-ugly-number-iii/) | Medium |
 <!---LeetCode Topics End-->
