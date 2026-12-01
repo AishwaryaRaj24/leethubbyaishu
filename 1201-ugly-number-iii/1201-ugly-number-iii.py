@@ -8,7 +8,7 @@ class Solution(object):
         def gcd(x, y):
 
             while y:
-                
+
                 x, y = y, x % y
             return x
         ab = lcm(a, b)
@@ -16,6 +16,7 @@ class Solution(object):
         ac = lcm(a, c)
         abc = lcm(ab, c)
         def count(x):
+            
             return (x // a + x // b + x // c
                     - x // ab - x // ac - x // bc
                     + x // abc)
