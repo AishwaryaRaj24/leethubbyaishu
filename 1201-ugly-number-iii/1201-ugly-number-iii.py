@@ -1,4 +1,5 @@
 class Solution(object):
+    
     def nthUglyNumber(self, n, a, b, c):
         def lcm(x, y):
             return (x * y) // gcd(x, y)
