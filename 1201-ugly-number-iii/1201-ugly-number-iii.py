@@ -16,13 +16,14 @@ class Solution(object):
         ac = lcm(a, c)
         abc = lcm(ab, c)
         def count(x):
-            
+
             return (x // a + x // b + x // c
                     - x // ab - x // ac - x // bc
                     + x // abc)
         left = 1
         right = 2 * 10**9
         while left < right:
+            
             mid = (left + right) // 2
             if count(mid) >= n:
                 right = mid
