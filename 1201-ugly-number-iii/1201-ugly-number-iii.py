@@ -26,8 +26,9 @@ class Solution(object):
 
             mid = (left + right) // 2
             if count(mid) >= n:
-                
+
                 right = mid
             else:
+                
                 left = mid + 1
         return left
