@@ -23,9 +23,10 @@ class Solution(object):
         left = 1
         right = 2 * 10**9
         while left < right:
-            
+
             mid = (left + right) // 2
             if count(mid) >= n:
+                
                 right = mid
             else:
                 left = mid + 1
