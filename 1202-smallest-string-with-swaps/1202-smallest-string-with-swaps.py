@@ -7,20 +7,15 @@ class Solution(object):
         """
         n = len(s)
         parent = list(range(n))
-
         def find(x):
             if parent[x] != x:
                 parent[x] = find(parent[x])
             return parent[x]
-
         def union(a, b):
             rootA = find(a)
             rootB = find(b)
-
             if rootA != rootB:
                 parent[rootA] = rootB
-
-        # Connect indices that can be swapped
         for a, b in pairs:
             union(a, b)
         groups = {}
