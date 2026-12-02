@@ -1,4 +1,5 @@
 class Solution(object):
+    
     def smallestStringWithSwaps(self, s, pairs):
         n = len(s)
         parent = list(range(n))
