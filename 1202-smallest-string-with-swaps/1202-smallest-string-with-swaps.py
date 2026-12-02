@@ -10,10 +10,11 @@ class Solution(object):
                 parent[x] = find(parent[x])
             return parent[x]
         def union(a, b):
-            
+
             rootA = find(a)
             rootB = find(b)
             if rootA != rootB:
+                
                 parent[rootA] = rootB
         for a, b in pairs:
             union(a, b)
