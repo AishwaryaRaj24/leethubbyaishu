@@ -28,10 +28,11 @@ class Solution(object):
                 groups[root] = []
             groups[root].append(s[i])
         for root in groups:
-            
+
             groups[root].sort(reverse=True)
         result = []
         for i in range(n):
+            
             root = find(i)
             result.append(groups[root].pop())
         return "".join(result)
