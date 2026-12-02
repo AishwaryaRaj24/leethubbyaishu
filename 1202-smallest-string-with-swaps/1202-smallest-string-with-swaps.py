@@ -1,10 +1,5 @@
 class Solution(object):
     def smallestStringWithSwaps(self, s, pairs):
-        """
-        :type s: str
-        :type pairs: List[List[int]]
-        :rtype: str
-        """
         n = len(s)
         parent = list(range(n))
         def find(x):
