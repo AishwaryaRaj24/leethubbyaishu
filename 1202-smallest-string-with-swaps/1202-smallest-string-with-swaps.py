@@ -14,9 +14,10 @@ class Solution(object):
             rootA = find(a)
             rootB = find(b)
             if rootA != rootB:
-                
+
                 parent[rootA] = rootB
         for a, b in pairs:
+            
             union(a, b)
         groups = {}
         for i in range(n):
