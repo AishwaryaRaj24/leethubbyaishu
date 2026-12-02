@@ -17,10 +17,11 @@ class Solution(object):
 
                 parent[rootA] = rootB
         for a, b in pairs:
-            
+
             union(a, b)
         groups = {}
         for i in range(n):
+            
             root = find(i)
             if root not in groups:
                 groups[root] = []
