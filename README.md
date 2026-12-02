@@ -16,6 +16,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/AishwaryaRaj24/leethubbyaishu/tree/main/0001-two-sum/) | Easy |
+| [1202-smallest-string-with-swaps](https://github.com/AishwaryaRaj24/leethubbyaishu/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/AishwaryaRaj24/leethubbyaishu/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/AishwaryaRaj24/leethubbyaishu/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/AishwaryaRaj24/leethubbyaishu/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
@@ -31,6 +32,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/AishwaryaRaj24/leethubbyaishu/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/AishwaryaRaj24/leethubbyaishu/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
@@ -40,10 +42,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/AishwaryaRaj24/leethubbyaishu/tree/main/0001-two-sum/) | Easy |
+| [1202-smallest-string-with-swaps](https://github.com/AishwaryaRaj24/leethubbyaishu/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/AishwaryaRaj24/leethubbyaishu/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/AishwaryaRaj24/leethubbyaishu/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [2076-process-restricted-friend-requests](https://github.com/AishwaryaRaj24/leethubbyaishu/tree/main/2076-process-restricted-friend-requests/) | Hard |
 ## Graph Theory
 | Problem Name | Difficulty |
@@ -81,4 +85,16 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1201-ugly-number-iii](https://github.com/AishwaryaRaj24/leethubbyaishu/tree/main/1201-ugly-number-iii/) | Medium |
+## String
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/AishwaryaRaj24/leethubbyaishu/tree/main/1202-smallest-string-with-swaps/) | Medium |
+## Depth-First Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/AishwaryaRaj24/leethubbyaishu/tree/main/1202-smallest-string-with-swaps/) | Medium |
+## Breadth-First Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/AishwaryaRaj24/leethubbyaishu/tree/main/1202-smallest-string-with-swaps/) | Medium |
 <!---LeetCode Topics End-->
