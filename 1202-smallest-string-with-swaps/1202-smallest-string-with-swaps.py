@@ -24,10 +24,11 @@ class Solution(object):
 
             root = find(i)
             if root not in groups:
-                
+
                 groups[root] = []
             groups[root].append(s[i])
         for root in groups:
+            
             groups[root].sort(reverse=True)
         result = []
         for i in range(n):
