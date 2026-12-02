@@ -1,11 +1,12 @@
 class Solution(object):
 
     def smallestStringWithSwaps(self, s, pairs):
-        
+
         n = len(s)
         parent = list(range(n))
         def find(x):
             if parent[x] != x:
+                
                 parent[x] = find(parent[x])
             return parent[x]
         def union(a, b):
